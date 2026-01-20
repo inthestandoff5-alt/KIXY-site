@@ -1,0 +1,240 @@
+@font-face {
+  font-display: swap;
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/antonio-v22-latin-regular.woff2") format("woff2"), url("../fonts/antonio-v22-latin-regular.woff") format("woff");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/antonio-v22-latin-500.woff2") format("woff2"), url("../fonts/antonio-v22-latin-500.woff") format("woff");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/antonio-v22-latin-600.woff2") format("woff2"), url("../fonts/antonio-v22-latin-600.woff") format("woff");
+}
+@font-face {
+  font-display: swap;
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/antonio-v22-latin-700.woff2") format("woff2"), url("../fonts/antonio-v22-latin-700.woff") format("woff");
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Antonio";
+  margin: 0;
+  background: linear-gradient(116.01deg, #85b73a 26.55%, #D6EF3F 63.28%, #cec73d 100%), linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));
+  font-family: Antonio, sans-serif;
+}
+
+.container {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-inp {
+  display: flex;
+  align-items: end;
+  gap: 64px;
+}
+
+.search {
+  width: 139px;
+  height: 33px;
+  margin-bottom: 19px;
+  padding: 5px 13px;
+  background-color: #78C600;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 33px;
+  text-align: center;
+}
+.search::-moz-placeholder {
+  color: white;
+}
+.search::placeholder {
+  color: white;
+}
+
+.navbar-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.home {
+  text-decoration-line: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+.home:hover {
+  border-bottom: 3px solid #62A101;
+}
+
+.hamburg-btn {
+  width: 24px;
+  height: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  background-image: url("../images/hamburg-btn.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.big-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text-box {
+  width: 640px;
+  padding-top: 221px;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: Antonio;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 150px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.two {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: Antonio;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 80px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.text {
+  font-family: Antonio;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.btns-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.buy {
+  width: 212px;
+  height: 61px;
+  top: 773px;
+  border: none;
+  cursor: pointer;
+  font-size: 30px;
+  font-weight: 700;
+  left: 70px;
+  opacity: 1;
+  border-radius: 14px;
+  background-color: #78C600;
+  color: white;
+  box-shadow: 0px 0px 35.2px -14px #62A101;
+}
+.buy:hover {
+  background-color: white;
+  color: #78C600;
+}
+
+.back-btn {
+  width: 61px;
+  height: 61px;
+  padding: 16px 15px;
+  border-radius: 14px;
+  opacity: 1;
+  top: 773px;
+  left: 306px;
+  background-color: #78C600;
+  border: none;
+  cursor: pointer;
+  background-image: url("../images/btn.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0px 0px 35.2px -14px #62A101;
+}
+.back-btn:hover {
+  background-color: #719934;
+}
+
+.hero-section {
+  position: relative;
+}
+
+.cros {
+  position: absolute;
+  right: 20px;
+  top: -150px;
+  cursor: pointer;
+  z-index: -4;
+}
+
+.box-spans {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+}
+
+.box-spans_span {
+  border: 2px solid #fff;
+  margin-top: 34px;
+  padding: 15px 23px;
+  color: white;
+  border-radius: 50%;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.box-spans_span:nth-child(4) {
+  padding: 15px 19px;
+}
+
+.web-sites {
+  display: flex;
+  align-items: center;
+  margin-top: 125px;
+  margin-bottom: 57px;
+  gap: 50px;
+}/*# sourceMappingURL=main.css.map */

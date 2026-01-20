@@ -1,0 +1,54 @@
+.header-intro{
+    @include flexbox;
+}
+
+.logo-inp{
+    display: flex;
+    align-items: end;
+    gap: 64px;
+}
+
+.search{
+    width: 139px;
+    height: 33px;
+    margin-bottom: 19px;
+    padding: 5px 13px;
+    background-color: #78C600;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 33px;
+    text-align: center;
+
+
+    &::placeholder{
+        color: white;
+    }
+}
+
+.navbar-list{
+    @include list-unstyled;
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+
+.home{
+    text-decoration-line: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+
+    &:hover{
+        border-bottom: 3px solid #62A101;
+    }
+}
+
+.hamburg-btn{
+    width: 24px;
+    height: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    @include bg(url("../images/hamburg-btn.svg"))
+}

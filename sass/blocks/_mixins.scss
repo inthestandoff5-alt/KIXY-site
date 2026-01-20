@@ -1,0 +1,19 @@
+@mixin flexbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+@mixin list-unstyled{
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+@mixin bg($img){
+    background-image: $img;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
