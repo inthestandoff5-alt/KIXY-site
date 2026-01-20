@@ -30,6 +30,10 @@
   box-sizing: border-box;
 }
 
+html {
+  overflow-x: hidden;
+}
+
 body {
   font-family: "Antonio";
   margin: 0;
@@ -203,7 +207,7 @@ body {
 
 .cros {
   position: absolute;
-  right: 20px;
+  right: -100px;
   top: -150px;
   cursor: pointer;
   z-index: -4;
